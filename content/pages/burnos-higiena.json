@@ -1,12 +1,12 @@
 {
   "title": "Burnos higiena Mažeikiuose",
+  "nav_label": "Burnos higiena",
   "slug": "burnos-higiena",
   "published": true,
   "parent": "paslaugos",
-  "nav_label": "Burnos higiena",
-  "menu_label": "",
   "show_in_menu": true,
   "menu_order": 30,
+  "menu_label": "",
   "meta_title": "Burnos higiena Mažeikiuose | GOJA klinika",
   "meta_description": "Profesionali burnos higiena Mažeikiuose: apnašų ir akmenų šalinimas, poliravimas, individualios rekomendacijos. Registracija GOJA klinikoje.",
   "og_image": "",
@@ -22,26 +22,28 @@
   "blocks": [
     {
       "type": "service_hero",
+      "hidden": false,
       "eyebrow": "BURNOS HIGIENA",
       "title": "Burnos higiena Mažeikiuose",
-      "lead": "Apnašų ir akmenų šalinimas, poliravimas ir individualios priežiūros rekomendacijos.",
       "intro": "",
       "button": {
         "text": "Registruotis konsultacijai",
         "url": "/registracija?paslauga=burnos-higiena"
       },
-      "offer_link": {
-        "text": "",
-        "url": ""
-      },
       "image": {
         "src": "/assets/hygiene.webp",
         "alt": "Profesionalios burnos higienos procedūra"
+      },
+      "lead": "Apnašų ir akmenų šalinimas, poliravimas ir individualios priežiūros rekomendacijos.",
+      "offer_link": {
+        "text": "Profesionali burnos higiena - 70€",
+        "url": "https://gojaklinika.lt/pasiulymai/profesionali-burnos-higiena-70-eur"
       },
       "image_uncropped": false
     },
     {
       "type": "service_content",
+      "hidden": false,
       "eyebrow": "INDIVIDUALUS POŽIŪRIS",
       "title": "Profesionali burnos higiena ir individuali priežiūra",
       "button": {
@@ -53,6 +55,7 @@
     },
     {
       "type": "guidance",
+      "hidden": false,
       "title": "Burnos higienos svarba dantenų sveikatai",
       "columns": [
         {
@@ -67,6 +70,7 @@
     },
     {
       "type": "steps",
+      "hidden": false,
       "eyebrow": "KAIP VYKSTA VIZITAS",
       "title": "Žingsnis po žingsnio.",
       "steps": [
@@ -90,10 +94,11 @@
     },
     {
       "type": "team",
-      "variant": "service",
-      "anchor": "",
+      "hidden": false,
       "title": "Gydytojai ir specialistai",
+      "variant": "service",
       "text": "Susipažinkite su GOJA klinikos komanda.",
+      "anchor": "",
       "specialists": []
     },
     {
@@ -101,12 +106,12 @@
       "hidden": false,
       "eyebrow": "",
       "title": "Kitos odontologijos paslaugos",
+      "parent": "paslaugos",
+      "card_link_text": "Plačiau apie paslaugą",
       "link": {
         "text": "Visos odontologijos paslaugos",
         "url": "/paslaugos"
-      },
-      "card_link_text": "Plačiau apie paslaugą",
-      "parent": "paslaugos"
+      }
     },
     {
       "type": "global_contact",
