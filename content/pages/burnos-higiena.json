@@ -99,7 +99,9 @@
       "variant": "service",
       "text": "Susipažinkite su GOJA klinikos komanda.",
       "anchor": "",
-      "specialists": []
+      "specialists": [
+        "karolina-kancauskaite"
+      ]
     },
     {
       "type": "related_services",
