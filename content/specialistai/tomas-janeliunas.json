@@ -1,5 +1,8 @@
 {
   "name": "Tomas Janeliūnas",
+  "name_cases": {
+    "instrumental": "Tomu Janeliūnu"
+  },
   "slug": "tomas-janeliunas",
   "published": true,
   "landing_page": true,
@@ -28,16 +31,12 @@
     }
   ],
   "services": [
-    "dantu-implantacija",
-    "dantu-protezavimas"
+    "dantu-implantacija"
   ],
   "button": {
     "text": "Registruotis konsultacijai",
     "url": "/registracija"
   },
   "meta_title": "Tomas Janeliūnas – burnos chirurgas Mažeikiuose | GOJA klinika",
-  "meta_description": "",
-  "name_cases": {
-    "instrumental": "Tomu Janeliūnu"
-  }
+  "meta_description": ""
 }
